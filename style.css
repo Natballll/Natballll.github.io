@@ -29,7 +29,13 @@ p {
     font-weight: 500;
 }
 
-.standard {
+li {
+    font-family: "Elms Sans", system-ui;
+    font-size: clamp(1rem, 1.2vw, 1.125rem);
+    font-weight: 500;
+}
+
+.ninety-five {
     width: 95%;
     /* max-width: 800px; */
     margin: 0 auto;
@@ -37,9 +43,15 @@ p {
     box-sizing: border-box;
 }
 
-.standard img {
+.ninety-five img {
     max-width: 100%;
     height: auto;
+}
+
+.narrow {
+    width: 95%;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 .wide {
@@ -89,7 +101,7 @@ p {
     display: block;
     border-radius: 8px;
     transition: transform 0.2s ease, opacity 0.2s ease;
-    margin: 12px 0 12px 0;
+    margin: 10px 0 12px 0;
 }
 
 .image-button:hover img {
