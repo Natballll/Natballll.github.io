@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 h1 {
     font-family: "Sniglet", system-ui;
     font-size: clamp(2.5rem, 5vw, 4.5rem);
@@ -244,3 +248,17 @@ li {
 .card:focus-within .card-text {
     opacity: 1;
 }
+
+/* .embed-infogram {
+    width=100%;
+    max-width: 902px;
+    margin: 0 auto;
+    aspect-ratio: 902 / 672;
+}
+
+.embed-infogram iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+} */
